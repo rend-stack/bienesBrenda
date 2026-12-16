@@ -1,0 +1,73 @@
+/*
+**********************************************************
+ESTILOS GENERALES
+**********************************************************   
+*/
+    
+html {
+    box-sizing: inherit;
+    font-size: 62.5%;
+}
+    
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+        
+body {
+    font-family: 'Lato', sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+}
+    
+.contenedor {
+    width: 95%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+        
+h1 {
+    font-size: 3.8rem;
+}
+    
+h2 {
+    font-size: 3.4rem;
+}
+    
+h3 {
+    font-size: 3rem;
+}
+    
+h4,
+h5 {
+    font-size: 2.6rem;
+}
+        
+img {
+    max-width: 100%;
+}
+
+/* ****************ESTTILOS DE LA PAGINA DE NOSOTROS************** */
+
+.site-header{
+    background-color: #333333;
+    margin: 0PX;
+    padding: 1rem 0rem 3rem 0rem;
+}
+
+.texto-nosotros blockquote{
+    font-weight: 900;
+    font-size: 2rem;
+    margin: 0rem;
+    padding: 1rem 0rem 3rem 0rem;
+}
+
+
+
+/*
+**********************************************************
+MEDIA QUERY
+**********************************************************   
+*/ 
+
